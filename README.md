@@ -2,7 +2,7 @@
 
 I am a low-level software engineer passionate about operating systems development, kernel architecture, and x86_64 assembly. I enjoy diving deep into hardware-software interaction, memory management, and writing freestanding code from scratch.
 
-## 🛠️ Tech Stack & Tools
+## Tech Stack & Tools
 
 - **Languages:** C (Freestanding), x86 Assembly (NASM)
 - **Toolchain & Build Systems:** GCC (x86_64-elf-gcc), Linker Scripts, Makefile, GDB
@@ -15,7 +15,7 @@ I am a low-level software engineer passionate about operating systems developmen
 
 My main focus is **[PointerOS](https://github.com/MrTop4ik/PointerOS)** — a 64-bit x86 hobby operating system built completely from scratch without standard libraries. 
 
-### ⚙️ Implemented Features:
+### Implemented Features:
 * **Core & CPU Initialization:** GDT, IDT, IST, PIT, PIC Remap, APIC (LAPIC, IOAPIC), and TSS.
 * **Memory Management:** PMM, VMM, Page Attribute Table (PAT), Buddy & Slab Allocators, kmalloc / kfree.
 * **Graphics & Logging:** Linear Framebuffer (LFB) with Write-Combining memory and a Backbuffer, custom Kernel Log Buffer (inspired by Linux's kring).
