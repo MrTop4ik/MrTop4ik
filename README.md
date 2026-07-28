@@ -11,7 +11,7 @@ I am a low-level software engineer passionate about operating systems developmen
 
 ---
 
-## 🚀 Featured Project: PointerOS
+## Featured Project: PointerOS
 
 My main focus is **[PointerOS](https://github.com/MrTop4ik/PointerOS)** — a 64-bit x86 hobby operating system built completely from scratch without standard libraries. 
 
@@ -22,17 +22,8 @@ My main focus is **[PointerOS](https://github.com/MrTop4ik/PointerOS)** — a 64
 * **Scheduling & Concurrency:** Multithreading with a Round Robin scheduler, Spinlocks, and Mutexes.
 * **Userspace:** Syscalls implementation and switching to Ring 3 (User threads execution).
 
-### 🗺️ In Progress & Roadmap:
+### In Progress & Roadmap:
 - [ ] **Process Isolation:** Moving from user threads to fully isolated process environments.
 - [ ] **Custom File System:** Designing and integrating a native file system from scratch.
 
 👉 *Check out the repository for source code, build instructions, and the full architectural roadmap: [MrTop4ik/PointerOS](https://github.com/MrTop4ik/PointerOS)*
-
----
-
-## 📈 GitHub Stats
-
-<p align="left">
-  <img src="https://vercel.app" alt="MrTop4ik's GitHub Stats" height="180px"/>
-  <img src="https://vercel.app" alt="Top Languages" height="180px"/>
-</p>
