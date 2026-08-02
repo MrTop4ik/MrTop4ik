@@ -11,9 +11,9 @@ I am a low-level software engineer passionate about operating systems developmen
 
 ---
 
-## Featured Project: PointerOS
+## Featured Project: DestinX
 
-My main focus is **[PointerOS](https://github.com/MrTop4ik/PointerOS)** — a 64-bit x86 hobby operating system built completely from scratch without standard libraries. 
+My main focus is **[DestinX](https://github.com/MrTop4ik/DestinX)** — a 64-bit x86 hobby operating system built completely from scratch without standard libraries. 
 
 ### Implemented Features:
 * **Core & CPU Initialization:** GDT, IDT, IST, PIT, PIC Remap, APIC (LAPIC, IOAPIC), and TSS.
@@ -26,4 +26,4 @@ My main focus is **[PointerOS](https://github.com/MrTop4ik/PointerOS)** — a 64
 - [ ] **Process Isolation:** Moving from user threads to fully isolated process environments.
 - [ ] **Custom File System:** Designing and integrating a native file system from scratch.
 
-👉 *Check out the repository for source code, build instructions, and the full architectural roadmap: [MrTop4ik/PointerOS](https://github.com/MrTop4ik/PointerOS)*
+👉 *Check out the repository for source code, build instructions, and the full architectural roadmap: [MrTop4ik/DestinX](https://github.com/MrTop4ik/DestinX)*
